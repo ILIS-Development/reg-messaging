@@ -1,3 +1,11 @@
+ABOUT THIS COPY
+This repository is a fork of FAO's SOLA Registry repository:
+https://github.com/SOLA-FAO/messaging
+It is maintained by ILIS-Development, and the code may differ from FAO's.
+This is not an official FAO project. See LICENSE.
+
+----------------------------------------------------------------------
+
 Messaging repository for the Solutions for Open Land Administration
 (SOLA) open source project. This repository provides multi-lingual
 messaging support to the SOLA client applications.
